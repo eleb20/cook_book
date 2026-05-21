@@ -1,0 +1,18 @@
+# Fichiers Python compilés
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# PDF générés en sortie (garder uniquement les exemples de démo)
+livre_de_recettes.pdf
+mon_livre.pdf
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Outils d'IDE
+.vscode/
+.idea/
